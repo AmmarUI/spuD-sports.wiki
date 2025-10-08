@@ -24,4 +24,4 @@ Pertama, saya mengubah model Shop yang saya buat pada tugas sebelumnya menjadi m
 
 Tidak ada kak, menurut saya sudah cukup jelas dan sangat membantu memahami kode yang ditulis.
 
-## 7. Screenshot Postman : ristek.link/ScreenshotPostmanTugas3PBP
+### [Screenshot Postman](ristek.link/ScreenshotPostmanTugas3PBP)
